@@ -1,0 +1,6 @@
+services:
+  - type: static
+    name: cuenta-regresiva
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
